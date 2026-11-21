@@ -1,13 +1,12 @@
 {
-  "url": "https://supplier-blackjack-print-alot.trycloudflare.com",
+  "url": "https://nathan-preston-ping-earned.trycloudflare.com",
   "localIps": [
-    "http://172.16.0.2:3000",
     "http://192.168.1.24:3000",
     "http://192.168.56.1:3000",
     "http://192.168.235.1:3000",
     "http://192.168.18.1:3000",
-    "http://172.20.64.1:3000"
+    "http://172.31.240.1:3000"
   ],
-  "updatedAt": 1794668659458,
-  "dateStr": "2026-11-14T15:04:19.458Z"
+  "updatedAt": 1795265731404,
+  "dateStr": "2026-11-21T12:55:31.404Z"
 }
