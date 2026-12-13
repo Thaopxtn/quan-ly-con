@@ -1,12 +1,12 @@
 {
-  "url": "https://evolution-nextel-mature-java.trycloudflare.com",
+  "url": "https://authorities-consultation-ext-allergy.trycloudflare.com",
   "localIps": [
-    "http://192.168.1.50:3000",
     "http://192.168.56.1:3000",
     "http://192.168.235.1:3000",
     "http://192.168.18.1:3000",
-    "http://172.27.64.1:3000"
+    "http://192.168.1.74:3000",
+    "http://192.168.32.1:3000"
   ],
-  "updatedAt": 1796781829552,
-  "dateStr": "2026-12-09T02:03:49.552Z"
+  "updatedAt": 1797134348567,
+  "dateStr": "2026-12-13T03:59:08.567Z"
 }
