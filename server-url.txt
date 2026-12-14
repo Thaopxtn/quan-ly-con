@@ -1,1 +1,1 @@
-https://authorities-consultation-ext-allergy.trycloudflare.com
+https://api.trycloudflare.com

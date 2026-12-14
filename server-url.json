@@ -1,12 +1,13 @@
 {
-  "url": "https://authorities-consultation-ext-allergy.trycloudflare.com",
+  "url": "https://api.trycloudflare.com",
   "localIps": [
     "http://192.168.56.1:3000",
     "http://192.168.235.1:3000",
     "http://192.168.18.1:3000",
     "http://192.168.1.74:3000",
-    "http://192.168.32.1:3000"
+    "http://192.168.32.1:3000",
+    "http://172.18.48.1:3000"
   ],
-  "updatedAt": 1797134348567,
-  "dateStr": "2026-12-13T03:59:08.567Z"
+  "updatedAt": 1797206689029,
+  "dateStr": "2026-12-14T00:04:49.029Z"
 }
