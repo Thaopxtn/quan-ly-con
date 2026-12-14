@@ -1,13 +1,12 @@
 {
-  "url": "https://yale-enough-forestry-nations.trycloudflare.com",
+  "url": "https://framework-sports-pink-autos.trycloudflare.com",
   "localIps": [
+    "http://192.168.1.25:3000",
     "http://192.168.56.1:3000",
     "http://192.168.235.1:3000",
     "http://192.168.18.1:3000",
-    "http://192.168.1.74:3000",
-    "http://192.168.32.1:3000",
-    "http://172.18.48.1:3000"
+    "http://172.22.224.1:3000"
   ],
-  "updatedAt": 1797207173379,
-  "dateStr": "2026-12-14T00:12:53.379Z"
+  "updatedAt": 1797225836503,
+  "dateStr": "2026-12-14T05:23:56.503Z"
 }
