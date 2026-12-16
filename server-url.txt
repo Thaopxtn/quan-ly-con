@@ -1,1 +1,1 @@
-https://indication-eagle-macro-crest.trycloudflare.com
+https://api.trycloudflare.com

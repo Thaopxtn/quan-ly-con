@@ -1,12 +1,13 @@
 {
-  "url": "https://indication-eagle-macro-crest.trycloudflare.com",
+  "url": "https://api.trycloudflare.com",
   "localIps": [
     "http://192.168.1.25:3000",
     "http://192.168.56.1:3000",
     "http://192.168.235.1:3000",
     "http://192.168.18.1:3000",
-    "http://172.18.112.1:3000"
+    "http://172.18.112.1:3000",
+    "http://172.18.48.1:3000"
   ],
-  "updatedAt": 1797392601993,
-  "dateStr": "2026-12-16T03:43:21.993Z"
+  "updatedAt": 1797393923243,
+  "dateStr": "2026-12-16T04:05:23.243Z"
 }
