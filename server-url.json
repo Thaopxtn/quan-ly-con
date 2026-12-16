@@ -1,12 +1,12 @@
 {
-  "url": "https://resistant-radiation-wise-trans.trycloudflare.com",
+  "url": "https://indication-eagle-macro-crest.trycloudflare.com",
   "localIps": [
     "http://192.168.1.25:3000",
     "http://192.168.56.1:3000",
     "http://192.168.235.1:3000",
     "http://192.168.18.1:3000",
-    "http://172.27.112.1:3000"
+    "http://172.18.112.1:3000"
   ],
-  "updatedAt": 1797236960587,
-  "dateStr": "2026-12-14T08:29:20.587Z"
+  "updatedAt": 1797392601993,
+  "dateStr": "2026-12-16T03:43:21.993Z"
 }
