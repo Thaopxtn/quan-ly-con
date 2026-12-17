@@ -1,13 +1,12 @@
 {
-  "url": "https://buzz-subsequent-hints-clinics.trycloudflare.com",
+  "url": "https://challenges-saskatchewan-sensitive-courses.trycloudflare.com",
   "localIps": [
-    "http://172.18.112.1:3000",
-    "http://172.18.48.1:3000",
-    "http://192.168.1.25:3000",
+    "http://192.168.1.92:3000",
     "http://192.168.56.1:3000",
     "http://192.168.235.1:3000",
-    "http://192.168.18.1:3000"
+    "http://192.168.18.1:3000",
+    "http://172.27.32.1:3000"
   ],
-  "updatedAt": 1797393989807,
-  "dateStr": "2026-12-16T04:06:29.807Z"
+  "updatedAt": 1797471592373,
+  "dateStr": "2026-12-17T01:39:52.373Z"
 }
