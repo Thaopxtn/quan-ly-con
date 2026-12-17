@@ -1,12 +1,12 @@
 {
-  "url": "https://challenges-saskatchewan-sensitive-courses.trycloudflare.com",
+  "url": "https://name-dense-calm-assets.trycloudflare.com",
   "localIps": [
     "http://192.168.1.92:3000",
     "http://192.168.56.1:3000",
     "http://192.168.235.1:3000",
     "http://192.168.18.1:3000",
-    "http://172.27.32.1:3000"
+    "http://172.31.112.1:3000"
   ],
-  "updatedAt": 1797471592373,
-  "dateStr": "2026-12-17T01:39:52.373Z"
+  "updatedAt": 1797494790506,
+  "dateStr": "2026-12-17T08:06:30.506Z"
 }
