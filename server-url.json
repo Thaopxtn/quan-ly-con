@@ -1,12 +1,12 @@
 {
-  "url": "https://name-dense-calm-assets.trycloudflare.com",
+  "url": "https://convergence-uniprotkb-expert-respiratory.trycloudflare.com",
   "localIps": [
     "http://192.168.1.92:3000",
     "http://192.168.56.1:3000",
     "http://192.168.235.1:3000",
     "http://192.168.18.1:3000",
-    "http://172.31.112.1:3000"
+    "http://172.31.224.1:3000"
   ],
-  "updatedAt": 1797494790506,
-  "dateStr": "2026-12-17T08:06:30.506Z"
+  "updatedAt": 1797820186543,
+  "dateStr": "2026-12-21T02:29:46.543Z"
 }
