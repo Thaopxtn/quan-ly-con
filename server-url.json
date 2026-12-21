@@ -1,12 +1,12 @@
 {
-  "url": "https://convergence-uniprotkb-expert-respiratory.trycloudflare.com",
+  "url": "https://scanning-suspected-firms-meal.trycloudflare.com",
   "localIps": [
+    "http://172.19.144.1:3000",
     "http://192.168.1.92:3000",
     "http://192.168.56.1:3000",
     "http://192.168.235.1:3000",
-    "http://192.168.18.1:3000",
-    "http://172.31.224.1:3000"
+    "http://192.168.18.1:3000"
   ],
-  "updatedAt": 1797820186543,
-  "dateStr": "2026-12-21T02:29:46.543Z"
+  "updatedAt": 1797822486270,
+  "dateStr": "2026-12-21T03:08:06.270Z"
 }
