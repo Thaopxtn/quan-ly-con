@@ -1,12 +1,12 @@
 {
-  "url": "https://scanning-suspected-firms-meal.trycloudflare.com",
+  "url": "https://considered-leon-again-russia.trycloudflare.com",
   "localIps": [
-    "http://172.19.144.1:3000",
     "http://192.168.1.92:3000",
     "http://192.168.56.1:3000",
     "http://192.168.235.1:3000",
-    "http://192.168.18.1:3000"
+    "http://192.168.18.1:3000",
+    "http://192.168.112.1:3000"
   ],
-  "updatedAt": 1797822486270,
-  "dateStr": "2026-12-21T03:08:06.270Z"
+  "updatedAt": 1797900527250,
+  "dateStr": "2026-12-22T00:48:47.250Z"
 }
