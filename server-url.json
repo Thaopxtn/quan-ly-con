@@ -1,12 +1,12 @@
 {
-  "url": "https://considered-leon-again-russia.trycloudflare.com",
+  "url": "https://mostly-miss-compromise-johnny.trycloudflare.com",
   "localIps": [
     "http://192.168.1.92:3000",
     "http://192.168.56.1:3000",
     "http://192.168.235.1:3000",
     "http://192.168.18.1:3000",
-    "http://192.168.112.1:3000"
+    "http://172.24.48.1:3000"
   ],
-  "updatedAt": 1797900527250,
-  "dateStr": "2026-12-22T00:48:47.250Z"
+  "updatedAt": 1797988172013,
+  "dateStr": "2026-12-23T01:09:32.013Z"
 }
