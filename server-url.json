@@ -1,13 +1,12 @@
 {
-  "url": "https://oecd-sodium-ver-superb.trycloudflare.com",
+  "url": "https://vehicles-coding-available-opponents.trycloudflare.com",
   "localIps": [
     "http://192.168.1.92:3000",
     "http://192.168.56.1:3000",
-    "http://10.59.204.114:3000",
     "http://192.168.235.1:3000",
     "http://192.168.18.1:3000",
-    "http://172.18.192.1:3000"
+    "http://172.20.160.1:3000"
   ],
-  "updatedAt": 1798391476176,
-  "dateStr": "2026-12-27T17:11:16.176Z"
+  "updatedAt": 1798430821581,
+  "dateStr": "2026-12-28T04:07:01.581Z"
 }
